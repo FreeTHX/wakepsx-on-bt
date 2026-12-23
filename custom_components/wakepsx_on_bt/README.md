@@ -40,13 +40,13 @@ The integration impersonates your paired DualShock/DualSense controller using a 
 ### ESPHome method
 
 1. Flash the ESP32 firmware — see [esphome/README.md](../../esphome/README.md).
-2. Copy the `wakepsx_on_bt` folder into your HA `custom_components` directory.
-3. Restart Home Assistant.
+2. Install the integration — see [Installation](../../README.md#installation).
+3. Restart Home Assistant if prompted.
 
 ### Bluetooth Dongle method
 
-1. Copy the `wakepsx_on_bt` folder into your HA `custom_components` directory.
-2. Restart Home Assistant.
+1. Install the integration — see [Installation](../../README.md#installation).
+2. Restart Home Assistant if prompted.
 
 Home Assistant automatically installs all required dependencies on restart. The Bluetooth layer is powered by [pywakepsx-on-bt](https://github.com/FreeTHX/pywakepsx-on-bt).
 
@@ -119,7 +119,7 @@ cards:
 
 ### Option 2: custom:button-card
 
-Requires [custom:button-card](https://github.com/custom-cards/button-card) installed via HACS → Frontend.
+Requires [custom:button-card](https://github.com/custom-cards/button-card) installed from the Home Assistant Marketplace.
 
 ```yaml
 type: custom:button-card

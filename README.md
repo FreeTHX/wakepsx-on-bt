@@ -17,13 +17,20 @@ The integration relies on **[pywakepsx-on-bt](https://github.com/FreeTHX/pywakep
 
 ## Quick start
 
-1. Copy `custom_components/wakepsx_on_bt/` into your HA `config/custom_components/` directory
-2. Restart Home Assistant
-3. Add the integration via **Settings → Devices & Services → Add Integration → Wake PSX on Bluetooth**
-4. Follow the config flow — connect your controller via USB when prompted
+<!-- ha-marketplace:exclude-start -->
+### Installation
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=FreeTHX&repository=wakepsx-on-bt&category=integration)
+
+Or manually: copy `custom_components/wakepsx_on_bt/` into your HA `config/custom_components/` directory and restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
+
+### Configuration
+
+Go to **Settings → Devices & Services → Add Integration → Wake PSX on Bluetooth** and connect your controller via USB when prompted.
 
 For the ESPHome method, flash the firmware first: see [esphome/README.md](esphome/README.md).
 
 ## License
 
-MIT License
+[MIT License](LICENSE)

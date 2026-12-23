@@ -9,3 +9,6 @@ esphome/.esphome/
 
 # Local Python virtual environments
 .venv/
+
+# Windows thumbnails
+Thumbs.db
